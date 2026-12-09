@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Informes y scripts generados por SecAudit: contienen datos del equipo auditado
+informe*.html
+informe*.json
+*.sarif
+secaudit-*.json
+arreglar*.ps1
+arreglar*.sh
+secaudit-fix*
+.secaudit/
+
+# Excepciones locales (pueden revelar qué riesgos se aceptan); súbelas sólo a propósito
+.secaudit-ignore.json
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

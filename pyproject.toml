@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secaudit"
+dynamic = ["version"]
+description = "Auditoría de seguridad unificada: sistema, red, web, Android y código, con panel gráfico local — por .lucxifvr_"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = ".lucxifvr_"}]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["security", "audit", "pentest", "hardening", "cybersecurity", "sast"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://lucxifvr-dev.github.io"
+Source = "https://github.com/lucxifvr-dev/secaudit"
+
+[project.scripts]
+secaudit = "secaudit.__main__:main"
+
+[tool.setuptools]
+packages = ["secaudit", "secaudit.modules"]
+
+[tool.setuptools.package-data]
+secaudit = ["ui.html", "logo.png"]
+
+[tool.setuptools.dynamic]
+version = {attr = "secaudit.__version__"}
