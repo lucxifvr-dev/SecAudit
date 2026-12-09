@@ -10,14 +10,14 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-f5a524"></a>
-  <img alt="Python 3.9+" src="https://img.shields.io/badge/python-3.9%2B-141110">
+  <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-141110">
   <img alt="Sin dependencias" src="https://img.shields.io/badge/dependencias-0-e5243b">
   <a href="https://github.com/lucxifvr-dev/secaudit/actions"><img alt="Pruebas" src="https://github.com/lucxifvr-dev/secaudit/actions/workflows/tests.yml/badge.svg"></a>
 </p>
 
 ---
 
-Auditoría de seguridad unificada para **Windows, Linux, macOS, Android, redes, sitios web y código**, con panel gráfico local. Sin dependencias: sólo Python 3.9+. Ningún dato sale de tu equipo, salvo la consulta de versiones de paquetes a OSV.dev (desactivable con `--offline`).
+Auditoría de seguridad unificada para **Windows, Linux, macOS, Android, redes, sitios web y código**, con panel gráfico local. Sin dependencias: sólo Python 3.10+. Ningún dato sale de tu equipo, salvo la consulta de versiones de paquetes a OSV.dev (desactivable con `--offline`).
 
 ## Instalación
 

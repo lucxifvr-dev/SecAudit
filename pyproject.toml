@@ -9,7 +9,7 @@ description = "Auditoría de seguridad unificada: sistema, red, web, Android y c
 readme = "README.md"
 license = {text = "MIT"}
 authors = [{name = ".lucxifvr_"}]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["security", "audit", "pentest", "hardening", "cybersecurity", "sast"]
 classifiers = [
